@@ -1,5 +1,5 @@
 # Predicting Loan Defaults for Banca Massiccia
-Click [HERE](https://github.com/choijin/Loan_Underwriting) to see the full and detailed script
+Click [HERE](https://github.com/choijin/loan-underwriting) to see the full and detailed script
 
 ## Project Overview
 This was a project in my Machine Learning in Finance course at NYU. The project aimed at enhancing the bank's loan underwriting process. Utilizing machine learning, I developed a model to predict the one-year Probability of Default (PD) for prospective borrowers, thereby enabling risk-based pricing and more informed loan decisions.
